@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/admin.html", "destination": "/admin.html" },
+    { "source": "/categories.html", "destination": "/categories.html" },
+    { "source": "/product.html", "destination": "/product.html" },
+    { "source": "/wishlist.html", "destination": "/wishlist.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/profile", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" },
+    { "source": "/privacy-policy", "destination": "/index.html" },
+    { "source": "/affiliate-disclosure", "destination": "/index.html" },
+    { "source": "/((?!.*\\.html$).*)", "destination": "/index.html" }
+  ]
+}

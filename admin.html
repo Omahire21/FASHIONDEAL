@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Deal Finder - Premium Deals for Women</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              accent: '#FF4D7D',
+              'dark-bg': '#0f0f12',
+              'dark-surface': '#16161a',
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Cropper.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+</head>
+<body class="font-sans antialiased text-primary-text selection:bg-accent selection:text-white transition-colors duration-500">
+    
+    <div id="nav-root"></div>
+
+    <main id="app-content" class="min-h-screen">
+        <!-- Content injected here will have a fade transition -->
+    </main>
+
+    <div id="footer-root"></div>
+
+    <div id="toast-container" class="fixed bottom-8 right-8 z-[200] flex flex-col gap-3"></div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
